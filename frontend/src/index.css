@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0B1020;
+  color: white;
+}
+
+/* Premium Card Styling */
+.card-premium {
+  @apply bg-surface rounded-2xl border border-muted/20 transition-all duration-300;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.card-premium:hover {
+  @apply border-muted/40 shadow-lg transform -translate-y-1;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+/* Metric Glow Effects */
+.metric-glow-positive {
+  @apply bg-gradient-to-br from-primary/5 to-transparent rounded-2xl border border-primary/20 transition-all duration-300 flex flex-col justify-between p-5 min-h-[180px];
+  box-shadow: inset 0 0 20px rgba(74, 222, 128, 0.1), 0 0 20px rgba(74, 222, 128, 0.05);
+}
+
+.metric-glow-positive:hover {
+  @apply border-primary/40;
+  box-shadow: inset 0 0 30px rgba(74, 222, 128, 0.15), 0 0 30px rgba(74, 222, 128, 0.1);
+}
+
+.metric-glow-warning {
+  @apply bg-gradient-to-br from-orange-500/5 to-transparent rounded-2xl border border-orange-400/20 transition-all duration-300 flex flex-col justify-between p-5 min-h-[180px];
+  box-shadow: inset 0 0 20px rgba(251, 146, 60, 0.1), 0 0 20px rgba(251, 146, 60, 0.05);
+}
+
+.metric-glow-warning:hover {
+  @apply border-orange-400/40;
+  box-shadow: inset 0 0 30px rgba(251, 146, 60, 0.15), 0 0 30px rgba(251, 146, 60, 0.1);
+}
+
+.metric-glow-danger {
+  @apply bg-gradient-to-br from-red-500/5 to-transparent rounded-2xl border border-red-400/20 transition-all duration-300 flex flex-col justify-between p-5 min-h-[180px];
+  box-shadow: inset 0 0 20px rgba(248, 113, 113, 0.1), 0 0 20px rgba(248, 113, 113, 0.05);
+}
+
+.metric-glow-danger:hover {
+  @apply border-red-400/40;
+  box-shadow: inset 0 0 30px rgba(248, 113, 113, 0.15), 0 0 30px rgba(248, 113, 113, 0.1);
+}
+
+/* Button Glow */
+.btn-glow {
+  @apply transition-all duration-300;
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.3);
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.4), inset 0 0 10px rgba(74, 222, 128, 0.1);
+}
+
+/* Loading Pulse */
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.pulse-soft {
+  animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Risk Bar Visualization */
+.risk-bar-container {
+  @apply flex gap-2 h-2 rounded-full overflow-hidden bg-muted/20;
+}
+
+.risk-bar-high {
+  @apply bg-red-500;
+}
+
+.risk-bar-medium {
+  @apply bg-orange-400;
+}
+
+.risk-bar-low {
+  @apply bg-green-500;
+}
+
+/* Premium Hero */
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(74, 222, 128, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+}
